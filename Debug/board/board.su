@@ -1,0 +1,15 @@
+C:\Workspaces_NXP\Audio\first_audio_project\drivers/fsl_clock.h:888:20:CLOCK_EnableClock	24	static
+../board/board.c:372:6:BOARD_SetFlexspiClock	16	static
+../board/board.c:294:6:BOARD_DeinitXip	16	static
+../board/board.c:310:6:BOARD_InitXip	32	static
+../board/board.c:409:6:BOARD_SetDeepSleepPinConfig	4	static
+../board/board.c:438:6:BOARD_RestoreDeepSleepPinConfig	4	static
+../board/board.c:453:6:BOARD_EnterDeepSleep	16	static
+../board/board.c:460:6:BOARD_EnterDeepPowerDown	16	static
+C:\Workspaces_NXP\Audio\first_audio_project\drivers/fsl_power.h:352:20:POWER_DisablePD	16	static
+../board/board.c:44:6:BOARD_InitDebugConsole	16	static
+../board/board.c:57:17:flexspi_hyper_ram_write_mcr	48	static
+../board/board.c:76:17:flexspi_hyper_ram_get_mcr	48	static
+../board/board.c:95:17:flexspi_hyper_ram_reset	40	static
+../board/board.c:121:10:BOARD_InitPsRam	424	static
+../board/board.c:401:6:BOARD_FlexspiClockSafeConfig	8	static
